@@ -20,7 +20,7 @@
 
 
 
-#include "platform.h"
+#include "vl53l8cx_platform.h"
 
 /**
  * @brief Current driver version.

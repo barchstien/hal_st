@@ -18,15 +18,16 @@ Description:
    User is calling a standard Zephyr driver and then the driver makes some calls to this library.
 
    In order to fit with Zephyr rules and simplify version updates, we have done a minimum of modifications :
-      - only mandatory files were copied (see ST doc um3109, chapter 3)
-      - platform.h and platform.c are prefixed with vl53l8cx_ and used in zephyr/drivers/sensor/st/vl53l8cx
-        they are empty shell provided by ST, to be implemented by user
-      - keep only API directory
-        (remove documentation and samples, see ST website for this)
+      - keep only mandatory files from API directory
+        (remove documentation and samples, see ST doc um3109, chapter 3)
+      - platform.h and platform.c are empty shell provided by ST, 
+        to be implemented by user
+        they are prefixed with vl53l8cx_ and used in zephyr drivers directory
 
    In order to use this library, you have to :
       * define CONFIG_HAS_STLIB and CONFIG_vl53l8cx
       ??* use NEWLIB_LIBC in prj.conf (needed for abs function)
+      ??* include vl53l8cx_api.h and vl53l8cx_platform.h in the driver .h
 
 Dependencies:
    This package depends on Zephyr I2C implementation and is linked statically.
