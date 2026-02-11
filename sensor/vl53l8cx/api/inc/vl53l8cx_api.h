@@ -1,4 +1,3 @@
-/* SPDX-License-Identifier: BSD-3-Clause */
 /**
   *
   * Copyright (c) 2021 STMicroelectronics.
@@ -8,7 +7,7 @@
   * in the root directory of this software component.
   * If no LICENSE file comes with this software, it is provided AS-IS.
   *
-  ******************************************************************************
+  * SPDX-License-Identifier: BSD-3-Clause
   */
 
 #ifndef VL53L8CX_API_H_

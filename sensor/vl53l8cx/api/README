@@ -1,5 +1,5 @@
 VL53L8CX
-#######
+########
 
 Origin:
    ST Microelectronics
@@ -17,15 +17,18 @@ Description:
    This library is called from the vl53l8cx driver and is kept transparent for user.
    User is calling a standard Zephyr driver and then the driver makes some calls to this library.
 
-   In order to fit with Zephyr rules and simplify version updates, we have done a minimum of modifications :
+   Modifications :
       - keep only mandatory files from API directory
         (remove documentation and samples, see ST doc um3109, chapter 3)
+
+        --> what to do with platform ? just ditch it ? use as iface-kinda ?
       - platform.h and platform.c are empty shell provided by ST, 
         to be implemented by user
         they are prefixed with vl53l8cx_ and used in zephyr drivers directory
 
    In order to use this library, you have to :
-      * define CONFIG_HAS_STLIB and CONFIG_vl53l8cx
+      * define CONFIG_vl53l8cx
+        CONFIG_HAS_STLIB is auto added
       ??* use NEWLIB_LIBC in prj.conf (needed for abs function)
       ??* include vl53l8cx_api.h and vl53l8cx_platform.h in the driver .h
 

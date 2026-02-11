@@ -1,4 +1,3 @@
-/* SPDX-License-Identifier: BSD-3-Clause */
 /**
   *
   * Copyright (c) 2021 STMicroelectronics.
@@ -8,7 +7,7 @@
   * in the root directory of this software component.
   * If no LICENSE file comes with this software, it is provided AS-IS.
   *
-  ******************************************************************************
+  * SPDX-License-Identifier: BSD-3-Clause
   */
 
 #include <stdlib.h>
@@ -366,7 +365,7 @@ uint8_t vl53l8cx_init(
 	if (crc_checksum != (uint32_t)0xc0b6c9e)
 	{
 		status |= VL53L8CX_STATUS_FW_CHECKSUM_FAIL;
-		goto exit
+		goto exit;
 	}
 
 	/* Get offset NVM data and store them into the offset buffer */
