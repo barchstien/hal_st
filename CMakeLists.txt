@@ -35,6 +35,7 @@ if(CONFIG_VL53L8CX)
 zephyr_include_directories(sensor/vl53l8cx/api/inc
 			   ${PROJECT_SOURCE_DIR}/drivers/sensor/st/vl53l8cx)
 zephyr_library_sources(sensor/vl53l8cx/api/src/vl53l8cx_api.c)
+zephyr_library_sources(sensor/vl53l8cx/api/src/vl53l8cx_plugin_xtalk.c)
 endif()
 
 if(CONFIG_AUDIO_MPXXDTYY)
